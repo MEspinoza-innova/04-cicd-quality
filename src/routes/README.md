@@ -1,5 +1,5 @@
 # Routes Folder
-
+#
 Routes define the pathways within your application.
 Fastify's structure supports the modular monolith approach, where your
 application is organized into distinct, self-contained modules.
